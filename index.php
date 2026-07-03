@@ -11,6 +11,10 @@
 <link rel="shortcut icon" href="favicon.ico" />
 <script src="highcharts.js"></script>
 <script src="exporting.js"></script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 <script language="JavaScript">
         $(function() {
             var mychart;
