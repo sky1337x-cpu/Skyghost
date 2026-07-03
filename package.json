@@ -1,0 +1,12 @@
+{
+  "name": "skyghost",
+  "version": "1.0.0",
+  "description": "Layer-7-Graph PHP project with Vercel Web Analytics",
+  "private": true,
+  "scripts": {
+    "build": "echo 'No build step required for static files'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
